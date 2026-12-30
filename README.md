@@ -17,14 +17,6 @@ I'm an engineering student at Panimalar Engineering College, with an interest in
 | React · TypeScript · JavaScript | Java · Spring Boot · Node.js · Express | PostgreSQL · MongoDB · Firebase |
 | React Native · Tailwind CSS | REST APIs · WebSockets | n8n · Git · GitHub |
 
-## Selected projects
-
-| Project | Overview |
-| :--- | :--- |
-| **[ReconPay](https://github.com/raghu0805/ReconPay)** | Mobile-first payments and expense reconciliation project with a Spring Boot backend and React Native frontend. |
-| **[InvestMatch](https://github.com/raghu0805/investormatch)** | A full-stack platform designed to connect startups with investors through matching and real-time messaging. |
-| **[LifeLink](https://github.com/raghu0805/Blood_Donation_Project)** | A blood donation finder project using React, Firebase, and workflow automation. |
-
 ## What I'm exploring
 
 - Spring Boot and backend application architecture
