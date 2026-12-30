@@ -2,7 +2,7 @@
 
 ![Raghu R — Software development](./assets/profile-banner.svg)
 
-[**Portfolio**](https://raghu0805.github.io/Portfolio/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/raghu0805/) &nbsp;·&nbsp; [**Repositories**](https://github.com/raghu0805?tab=repositories)
+[**Portfolio**](https://raghu0805.github.io/Portfolio/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/raghu0805/) &nbsp;·&nbsp; [**Contact**](https://raghu0805.github.io/Portfolio/#contact)
 
 </div>
 
